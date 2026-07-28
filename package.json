@@ -1,12 +1,10 @@
 {
   "name": "stitch-ai-matcher",
-  "version": "1.0.0",
-  "description": "AI Course Matcher on Vercel",
+  "version": "2.5.0",
+  "description": "AI 기반 맞춤형 인강 및 커리큘럼 수색 플랫폼",
+  "main": "public/index.html",
   "scripts": {
-    "start": "node api/generate.js"
+    "start": "serve public"
   },
-  "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5"
-  }
+  "dependencies": {}
 }
